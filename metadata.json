@@ -1,0 +1,6 @@
+{
+  "name": "AI Research Platform",
+  "description": "An AI-powered professional research conference and journal management system supporting double-blind peer review workflows, multi-role dashboards, dynamic review forms, automated checks, and intelligent AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
